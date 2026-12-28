@@ -1,0 +1,6 @@
+# Rules for this project
+
+Only what's different about this project. The rules for every project are in the
+`AGENTS.md` at the top of the repository. If they disagree, this page wins.
+
+Add rules here, one line each.
