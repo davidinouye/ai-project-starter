@@ -54,8 +54,12 @@ When something comes up, send it to your project's session: a photo, a screensho
 message, or a thought you say out loud. Say "save this," with a few words about it. It goes in
 that project's inbox.
 
-When you have time to focus, say "help me process my inbox." The AI goes through it with you,
+When you have time to focus, say "help me organize my inbox." The AI goes through it with you,
 one thing at a time.
+
+**Already have a pile?** If you're bringing in old emails, notes, or chats, add them and say
+"help me catch up." The AI reads everything and pulls out what needs your attention. Then you
+sort it together and make a plan. You only do this once.
 
 ## Get a page you can open or share
 

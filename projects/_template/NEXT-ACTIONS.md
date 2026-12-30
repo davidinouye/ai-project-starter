@@ -15,6 +15,10 @@ another person. Add the date if there's a deadline.
 
 Who, for what, and since when.
 
+## Later
+
+Real tasks, but not yet. Say when to look at each one again.
+
 ## Done
 
 Newest first, with the date.
