@@ -12,7 +12,7 @@ An AI may suggest one, marked "suggested."
 
 ## If files disagree
 
-1. `PROJECT.md` and the newest entry in `DECISIONS.md` say what the person wants.
+1. The goal page and the newest decision say what the person wants.
 2. For facts, the source with higher trust wins. Point out the disagreement.
 3. An original beats its summary.
-4. `CONTEXT.md` and notes in `agent-workspace/` never settle a question.
+4. The status page and the AI's own notes never settle a question.

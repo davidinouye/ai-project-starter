@@ -4,7 +4,7 @@
 the project needs. Leave out phone numbers, addresses, health, money, and other
 private matters.*
 
-**Built from:** (source files, or "interview" and the date)
+**Built from:** (the sources used, or "interview" and the date)
 
 | Name | Role in this project | What they decide or do | Good to know |
 |---|---|---|---|

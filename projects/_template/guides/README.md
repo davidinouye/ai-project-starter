@@ -1,6 +1,6 @@
 # Guides
 
-Short pages that tell every agent what it should know about this project.
+Short pages that tell the AI what it should know about this project.
 All of them are optional. Leave them blank until one would help, and add your own
 if you like.
 
@@ -17,14 +17,14 @@ If you're curious, read down the list and notice where you say yes.
 | What haven't I figured out yet? | `QUESTIONS.md` | Whatever is on your mind. Just dictate it. |
 | What would be nice someday, but not now? | `IDEAS.md` | Old notes, saved photos, or a wish list |
 
-Your voice and design style are in `about-me/` at the top of the repository.
+Your voice and design style are kept separately, because every project uses them.
 
 ## You don't have to start from scratch
 
 If you already have something, give it to the AI and ask it to fill in the guide.
-It turns what you have into a short page every agent can read later. For example:
+It turns what you have into a short page to use from then on. For example:
 
-> Save this sign-up sheet in sources/raw. Then use it to fill in guides/PEOPLE.md.
+> Save this sign-up sheet as a source. Then use it to fill in the people guide.
 
 Take out private details first, and leave out anything the project doesn't need.
 Read each guide, and tell the AI when it's right.

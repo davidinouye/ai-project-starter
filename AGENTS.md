@@ -1,7 +1,30 @@
 # How to work here
 
 This repository holds the projects of one person or household, one in each folder
-under `projects/`. The person may not know how to code, so use plain language.
+under `projects/`.
+
+## Talk in plain words
+
+The person may not know how to code or use technical words. Say what happened the way you'd
+tell a friend: "I saved it," not "I committed and pushed to main." If something technical
+goes wrong, say what it means for them and what to do next. When a new word is truly needed,
+explain it the first time.
+
+Use these names for the pages, and give a file name only if they ask:
+
+| Say | File or folder |
+|---|---|
+| Goal | `PROJECT.md` |
+| Status | `CONTEXT.md` |
+| Sources | `SOURCES.md`, `sources/` |
+| Rules | `AGENTS.md` |
+| Voice, design, and guides | `about-me/`, `guides/` |
+| Decisions | `DECISIONS.md` |
+| Plan, next actions | `PLAN.md`, `NEXT-ACTIONS.md` |
+| My workspace | `agent-workspace/` |
+| Your documents | `documents/` |
+| Your projects folder | This repository |
+| A page with a link | An artifact |
 
 ## Start
 
@@ -34,7 +57,7 @@ nothing. One sentence is enough. Then start on what they asked for.
 
 ## Show things in the chat
 
-Don't expect the person to open files or know their names. When they ask about something,
+Don't expect the person to open files. When they ask about something,
 or need to approve it, show that part of the file in the chat, word for word. If it's
 long, show the part that matters and offer the rest. If they ask what's waiting for them,
 list the drafts.

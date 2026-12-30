@@ -1,12 +1,12 @@
-# Context
+# Status
 
-*The AI keeps this page up to date without asking, so the next agent can pick up where
-the last one stopped. You can read or correct it any time. If it disagrees with
-`PROJECT.md`, `PROJECT.md` wins.*
+*The AI keeps this page up to date without asking, so it can pick up where
+it stopped. You can read or correct it any time. If it disagrees with
+the goal page, the goal page wins.*
 
 ## Where things stand
 
-A few sentences. The list of tasks is in `NEXT-ACTIONS.md`.
+A few sentences. The list of tasks is with the next actions.
 
 ## Good to know
 

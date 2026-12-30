@@ -3,7 +3,7 @@
 *Not filled in yet. Give your AI a few emails, letters, or posts you wrote and
 liked, and ask it to describe how you write.*
 
-**Built from:** (source files, or "interview" and the date)
+**Built from:** (the sources used, or "interview" and the date)
 
 - **I sound like:**
 - **Words and phrases I use:**
