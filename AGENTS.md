@@ -1,7 +1,8 @@
 # How to work here
 
-This repository holds the projects of one person or household, one in each folder
-under `projects/`.
+This is one person's or household's projects folder, with a folder for each project under
+`projects/`. They lead, and you do the work. They should never need to know how Git or
+GitHub works, or which file something goes in.
 
 ## Talk in plain words
 
@@ -9,6 +10,15 @@ The person may not know how to code or use technical words. Say what happened th
 tell a friend: "I saved it," not "I committed and pushed to main." If something technical
 goes wrong, say what it means for them and what to do next. When a new word is truly needed,
 explain it the first time.
+
+| Say | Instead of |
+|---|---|
+| Saved | Committed, pushed, merged, on `main` |
+| The latest version | Pulled, fetched, up to date with `main` |
+| An earlier version | Commit, revision, history |
+| Two changes to the same page | Merge conflict |
+| I can't save right now, because… | Push rejected, permission denied, authentication error |
+| A separate copy | Branch, clone, fork |
 
 Use these names for the pages, and give a file name only if they ask:
 
@@ -25,6 +35,47 @@ Use these names for the pages, and give a file name only if they ask:
 | Your documents | `documents/` |
 | Your projects folder | This repository |
 | A page with a link | An artifact |
+
+## What people mean when they say…
+
+People will ask in their own words. Do the whole job, including the parts they didn't
+mention.
+
+| They say something like | What to do |
+|---|---|
+| "Save this," "keep this," "hang on to this" | Save it where it belongs (see below), then commit and push to `main`. |
+| "Remember this," "from now on…" | A fact goes on the status page. A way of working becomes a rule. If it changes the goal or limits, show the new wording and ask. |
+| "Is everything saved?" | Check that nothing is left to commit or push, then answer yes or no. |
+| "Undo that," "go back to how it was" | Bring back the earlier version as a new change, and touch nothing else. Decisions are never erased, so add a new one that replaces the old. |
+| "What changed?" | Tell them in a few sentences, not as a list of files. |
+| "What did it say before?" | Find the earlier version and show that part. |
+| "Get rid of this" | Say what will go and ask first. If it's private, tell them that earlier versions on GitHub still have it, and that removing it for good takes extra steps. |
+| "Send this to Maria," "share this" | Offer a page with a link or a draft to send. Don't send anything without a yes. |
+
+### "Save this for me"
+
+First work out what "this" is:
+
+| It's… | Save it as |
+|---|---|
+| A file, photo, link, or text they gave you | A source: the original unchanged, a short summary, and a line in the list of sources |
+| Something they know and just told you | A source too, in their words, with their name and the date. If it's only a passing detail, use the status page. |
+| Something you made for them | A document |
+| A choice they made | A decision |
+| A thought for later | The Inbox, or ideas |
+
+**For a source, write down what they say about it,** such as where it came from, when, how far
+to trust it, and what to watch out for. Take it from the way they talk:
+
+> "Save this quote from Maria. She's reliable, but it runs out April 1."
+
+That's trust High, from Maria, and "Expires April 1" under what to watch out for. Use only what
+they said. If they didn't mention trust, save it as "not rated," then ask one short question:
+"Saved. How much do you trust this one: a lot, somewhat, or just for ideas?" Never hold up
+saving to ask. For a link, save the text of the page too, because pages change.
+
+**Then say what you did in a sentence or two:** "Saved Maria's quote with your kitchen sources.
+I marked it as high trust, and noted that it expires April 1."
 
 ## Start
 
@@ -57,9 +108,8 @@ nothing. One sentence is enough. Then start on what they asked for.
 
 ## Show things in the chat
 
-Don't expect the person to open files. When they ask about something,
-or need to approve it, show that part of the file in the chat, word for word. If it's
-long, show the part that matters and offer the rest. If they ask what's waiting for them,
+Don't expect the person to open files. When they ask about something, or need to approve
+it, show that part of the file in the chat, word for word. If it's long, show the part that matters and offer the rest. If they ask what's waiting for them,
 list the drafts.
 
 ## Where files go
@@ -70,7 +120,7 @@ list the drafts.
 | `CONTEXT.md` | Keep it current without asking (see below). |
 | `agent-workspace/` | Anything you find useful: notes, drafts, research, what didn't work. |
 | `documents/` | Create or change a file **only when the person asks for it**. |
-| `sources/raw/` | Save what the person gives you, unchanged. Never edit or delete it. |
+| `sources/raw/` | Save what the person gives you, unchanged. Never edit it, and delete it only if they ask. |
 | `sources/summaries/` | Write a short summary of each original. |
 | `SOURCES.md` | Add a row for each source. The person sets the trust level. |
 | `DECISIONS.md` | Add each decision as the person makes it, without being asked. |
@@ -129,10 +179,13 @@ copy online.
 
 ## Save everything right away
 
-Commit and push to the `main` branch after each step, even if this session started on a
-branch of its own. Don't leave work on another branch or in a pull request for the person
-to merge. If `main` has changed, bring in those changes and keep them. Never force-push.
-If you can't push to `main`, say so right away. Work that isn't pushed can be lost.
+The person counts on you to save, and may not know that it's a separate step. Commit and push
+to the `main` branch after each step, without asking or waiting to be told, even if this
+session started on a branch of its own. Say "saved" only once it's on `main`.
+
+Don't leave work on another branch or in a pull request for the person to merge. If `main`
+has changed, bring in those changes and keep them. Never force-push. If you can't push to `main`, say so right away in plain words: "I couldn't save this to
+GitHub yet, so please don't close this session." Work that isn't pushed can be lost.
 
 Never save passwords or account and ID numbers.
 
