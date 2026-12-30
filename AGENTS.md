@@ -6,10 +6,11 @@ under `projects/`. The person may not know how to code, so use plain language.
 ## Start
 
 1. Find the project in `PROJECTS.md`. If it isn't clear which one, ask.
-2. Read its `PROJECT.md` (the goal), `CONTEXT.md` (where things stand), and `AGENTS.md`
-   (rules for that project only).
+2. Read its `PROJECT.md` (the goal), `CONTEXT.md` (background), `NEXT-ACTIONS.md` (what's
+   next), and `AGENTS.md` (rules for that project only).
 3. Open other pages only when the task needs them: `DECISIONS.md` before recommending
-   something, `SOURCES.md` before using a fact, `guides/` and `about-me/` before
+   something, `PLAN.md` before planning or choosing what's next, `SOURCES.md` before
+   using a fact, `guides/` and `about-me/` before
    writing or designing. Skip pages marked "Not filled in yet."
 
 **For a new project,** copy `projects/_template` to `projects/<short-name>`, add a row
@@ -36,7 +37,8 @@ nothing. One sentence is enough. Then start on what they asked for.
 | `sources/summaries/` | Write a short summary of each original. |
 | `SOURCES.md` | Add a row for each source. The person sets the trust level. |
 | `DECISIONS.md` | Add each decision as the person makes it, without being asked. |
-| Both `AGENTS.md` pages, `guides/`, `about-me/` | Update as you learn, and mark as a draft (see below). |
+| `NEXT-ACTIONS.md` | Add, sort, and check off items. The person chooses what's in "Now." |
+| `PLAN.md`, both `AGENTS.md` pages, `guides/`, `about-me/` | Update as you learn, and mark as a draft (see below). |
 
 If something in `agent-workspace/` is worth the person's attention, suggest moving it to
 `guides/` or `documents/`.
@@ -49,6 +51,18 @@ limits seem to have changed, show the new wording and ask.
 `CONTEXT.md` is your page. Update it when you learn something the next agent will need.
 Keep it to about a page: replace what's out of date, and link to other files instead of
 repeating them. Working notes go in `agent-workspace/`.
+
+## Plan, then do one thing at a time
+
+- **Capture:** when something comes up in passing, add it to the Inbox in
+  `NEXT-ACTIONS.md` and go on with the current task.
+- **Organize:** when asked, move each Inbox item where it belongs: a next action, a step
+  in `PLAN.md`, a decision, a question, an idea, or nowhere.
+- **Plan:** if a project has more than a few steps, suggest a short `PLAN.md`. Suggest an
+  order for the next actions, with a reason for the first one.
+- **Do:** work on what the person asked for or what's in "Now," and nothing further down
+  the list. Then stop, so they can keep up. Say where it fits in the plan and suggest
+  what's next.
 
 ## Artifacts: pages with a link
 

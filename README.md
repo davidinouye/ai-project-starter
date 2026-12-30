@@ -20,6 +20,8 @@ for you to read it.
 |---|---|---|
 | `PROJECT.md` | What you're going for. Everything else follows it. | You. The AI asks before any change. |
 | `CONTEXT.md` | Where things stand, and background the AI needs | AI, freely. Correct it any time. |
+| `PLAN.md` | The big steps from here to done | AI drafts, you check |
+| `NEXT-ACTIONS.md` | What to do now, what's next, and an inbox for everything else | You choose what's in "Now." The AI keeps the rest tidy. |
 | `AGENTS.md` | Rules for this project only | AI drafts, you check |
 | `SOURCES.md` | Which file to open for what, and how far to trust it | AI drafts, you set the trust |
 | `DECISIONS.md` | Every decision and why, never erased | AI adds each one as you make it |
