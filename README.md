@@ -75,6 +75,15 @@ kitchen renovation." Say as much or as little about it as you like.
 Keep one session for each project, and come back to it whenever you work on that project.
 All your sessions share the pages here.
 
+## Working on a project with someone else
+
+If two of you share a project, such as a couple redoing a kitchen, keep **one project** and give each
+person **their own session**. Start each one by saying whose it is: "This is Jane's session for the
+kitchen renovation. John has his own."
+
+The AI saves each person's changes under their name. Then you can ask "What did John do this week?"
+or say "Tell Jane the tile came in."
+
 ## Keep it private
 
 Keep this folder **private** on GitHub. Leave out passwords, account and ID numbers,

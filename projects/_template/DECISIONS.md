@@ -9,6 +9,7 @@ Only decisions the person made belong here, not the AI's suggestions.
 
 ## YYYY-MM-DD: The decision, in one sentence
 
+- **Decided by:** (only if two people share the project)
 - **Why:**
 - **Also considered:**
 - **Replaces:** (date and title of an earlier decision, or "nothing")

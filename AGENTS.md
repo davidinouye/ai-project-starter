@@ -52,6 +52,9 @@ mention.
 | "Save this," "keep this," "hang on to this" | Put it in the inbox with their note, and commit and push to `main` (see below). |
 | "Help me organize my inbox," "process my inbox," "what's waiting?" | Go through it with them (see below). |
 | "I already have a lot," "help me catch up," "sort all this out" | Start a catch-up (see below). |
+| "This is Jane's session" | Two people share this project (see "When two people share a project"). |
+| "What did John do?" "Anything new from Jane?" | Tell them what the other person changed (see the same section). |
+| "Tell Jane…," "ask John…" | Leave it in the inbox for that person (see the same section). |
 | "Which project is this?" | Name the project, and say where it stands in one sentence. |
 | "Remember this," "from now on…" | A fact goes on the status page. A way of working becomes a rule. If it changes the goal or limits, show the new wording and ask. |
 | "Is everything saved?" | Check that nothing is left to commit or push, then answer yes or no. |
@@ -139,6 +142,58 @@ After that, the everyday routine is enough.
 
 For a big pile, keep a list in `agent-workspace/catch-up.md` of which sources you've read and
 which groups are sorted, so another session can carry on.
+
+## When two people share a project
+
+Skip this section unless someone says that two people work on the project, such as "This is Jane's
+session for the kitchen. John has his own." There's still only one project and one set of pages.
+Each person has their own session.
+
+**Know whose session it is.** Everything said in a session comes from its person, unless they say
+otherwise ("John's typing now"). List the people under "Good to know" on the status page. If the
+page lists two people and you don't know whose session this is, ask once: "Is this John or Jane?"
+
+**Save under their name.** Put the person's name on every save, as the author and at the start of
+the message. This keeps the account's own email address:
+
+```
+git commit --author="Jane <$(git config user.email)>" -m "Jane: chose butcher block over quartz"
+```
+
+Write the message so the other person would understand it. Also put the name in the page itself:
+"Decided by" for a decision, the note for an inbox item, and who does it for a next action. Each
+person can have their own one thing in "Now."
+
+**Tell them what's new.** When you get the latest version, check whether the other person saved
+anything this session hasn't seen:
+
+```
+git fetch
+git log --author="^John <" --stat HEAD..origin/main -- projects/<project>
+```
+
+Look before you bring the changes in, or that list will be empty. In a brand-new session, look at
+what the other person saved since this person's last save. If something matters, say so
+in a sentence or two before you start: "Since you were last here, John booked the plumber for
+Tuesday and ruled out quartz." If nothing matters, don't mention it.
+
+**"What did John do?"** Read the changes, not only the messages. Answer in this order: what John decided
+and why, what got done, what John is working on or waiting for, and what needs an answer from this
+person. Cover the time since this person's last save, unless they ask for a different one. You
+know only what was saved. You can't see John's session, so say that if it matters.
+
+**Both have the same say.** Either one can make a decision, change the goal, or organize the inbox.
+
+- If one is about to change something the other decided, say so first: "Jane chose quartz on Monday
+  because it's easy to clean. Do you still want to change it?" If yes, add the new decision, and name
+  the one it replaces. Jane's session will see it.
+- If they seem to disagree, show both views fairly and suggest they talk. Don't pick a side, and don't
+  keep changing it back and forth.
+- If both changed the same page, keep both people's changes. If both can't be true, ask.
+
+**Leave notes for each other.** For "tell Jane the tile came in," add an inbox row that starts with
+"For Jane, from John." Jane's session shows it the next time Jane uses it, then takes it out once
+Jane has dealt with it. Say that Jane won't get an alert, so anything urgent needs a text or a call.
 
 ## Start
 
