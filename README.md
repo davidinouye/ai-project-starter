@@ -45,8 +45,12 @@ you can open the link until you share it.
 
 ## Start a new project
 
-Tell your AI: "Start a new project called kitchen renovation," and say as much or
-as little about it as you like. It copies `projects/_template`.
+Open a new Claude Code session on this repository and say: "Start a new project called
+kitchen renovation." Say as much or as little about it as you like. The AI copies
+`projects/_template`.
+
+Keep one session for each project, and come back to it whenever you work on that project.
+All your sessions share the files here.
 
 ## Keep it private
 

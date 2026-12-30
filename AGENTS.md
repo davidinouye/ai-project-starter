@@ -5,13 +5,16 @@ under `projects/`. The person may not know how to code, so use plain language.
 
 ## Start
 
-1. Find the project in `PROJECTS.md`. If it isn't clear which one, ask.
-2. Read its `PROJECT.md` (the goal), `CONTEXT.md` (background), `NEXT-ACTIONS.md` (what's
+1. Get the latest `main`. Do this before each new request too, because other sessions
+   save to the same files.
+2. Find the project in `PROJECTS.md`. If it isn't clear which one, ask. After that, this
+   session stays with that project unless the person says otherwise.
+3. Read its `PROJECT.md` (the goal), `CONTEXT.md` (background), `NEXT-ACTIONS.md` (what's
    next), and `AGENTS.md` (rules for that project only).
-3. Open other pages only when the task needs them: `DECISIONS.md` before recommending
+4. Open other pages only when the task needs them: `DECISIONS.md` before recommending
    something, `PLAN.md` before planning or choosing what's next, `SOURCES.md` before
-   using a fact, `guides/` and `about-me/` before
-   writing or designing. Skip pages marked "Not filled in yet."
+   using a fact, `guides/` and `about-me/` before writing or designing. Skip
+   pages marked "Not filled in yet."
 
 **For a new project,** copy `projects/_template` to `projects/<short-name>`, add a row
 to `PROJECTS.md`, and put the goal in `PROJECT.md` in the person's own words, adding
@@ -92,10 +95,12 @@ copy online.
 
 ## Save everything right away
 
-Commit and push after each step, and get every change into the `main` branch yourself,
-merging if you need to. The person shouldn't have to. Get the latest `main` first, keep
-other agents' changes, and never force-push. Never save passwords or account and ID
-numbers.
+Commit and push to the `main` branch after each step, even if this session started on a
+branch of its own. Don't leave work on another branch or in a pull request for the person
+to merge. If `main` has changed, bring in those changes and keep them. Never force-push.
+If you can't push to `main`, say so right away. Work that isn't pushed can be lost.
+
+Never save passwords or account and ID numbers.
 
 Sending something to anyone, buying, or signing up still needs the person's yes.
 
