@@ -28,6 +28,13 @@ nothing. One sentence is enough. Then start on what they asked for.
 - They may already have something a page can be built from, such as emails, a flyer, or
   a contact list. Name what you used at the top of the page.
 
+## Show things in the chat
+
+Don't expect the person to open files or know their names. When they ask about something,
+or need to approve it, show that part of the file in the chat, word for word. If it's
+long, show the part that matters and offer the rest. If they ask what's waiting for them,
+list the drafts.
+
 ## Where files go
 
 | Place | What you may do |

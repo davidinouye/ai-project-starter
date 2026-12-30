@@ -30,7 +30,8 @@ for you to read it.
 | `documents/` | Things you asked for, to use or share | AI, only when you ask |
 | `agent-workspace/` | The AI's own notes and drafts. You can ignore it. | AI, freely |
 
-If you read only one page, read `PROJECT.md`.
+You don't have to open any of these. Ask your AI to show you what you want to see, such
+as "What have we decided?" or "What's waiting for me to check?"
 
 ## You don't have to fill anything in
 
