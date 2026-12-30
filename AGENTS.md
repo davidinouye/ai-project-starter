@@ -30,6 +30,7 @@ Use these names for the pages, and give a file name only if they ask:
 | Rules | `AGENTS.md` |
 | Voice, design, and guides | `about-me/`, `guides/` |
 | Decisions | `DECISIONS.md` |
+| Inbox | `INBOX.md` |
 | Plan, next actions | `PLAN.md`, `NEXT-ACTIONS.md` |
 | My workspace | `agent-workspace/` |
 | Your documents | `documents/` |
@@ -43,7 +44,9 @@ mention.
 
 | They say something like | What to do |
 |---|---|
-| "Save this," "keep this," "hang on to this" | Save it where it belongs (see below), then commit and push to `main`. |
+| "Save this," "keep this," "hang on to this" | Put it in the inbox with their note, and commit and push to `main` (see below). |
+| "Help me process my inbox," "what's waiting?" | Go through it with them (see below). |
+| "Which project is this?" | Name the project, and say where it stands in one sentence. |
 | "Remember this," "from now on…" | A fact goes on the status page. A way of working becomes a rule. If it changes the goal or limits, show the new wording and ask. |
 | "Is everything saved?" | Check that nothing is left to commit or push, then answer yes or no. |
 | "Undo that," "go back to how it was" | Bring back the earlier version as a new change, and touch nothing else. Decisions are never erased, so add a new one that replaces the old. |
@@ -52,30 +55,49 @@ mention.
 | "Get rid of this" | Say what will go and ask first. If it's private, tell them that earlier versions on GitHub still have it, and that removing it for good takes extra steps. |
 | "Send this to Maria," "share this" | Offer a page with a link or a draft to send. Don't send anything without a yes. |
 
-### "Save this for me"
+### "Save this for me": capture now, sort later
 
-First work out what "this" is:
+People often capture things while they're out, or in the middle of something else. Make it
+take seconds.
 
-| It's… | Save it as |
+1. **Save it as it is.** Put a photo, screenshot, file, email, or the text of a link in
+   `sources/raw/`, unchanged. Add a line to `SOURCES.md`.
+2. **Add a row to `INBOX.md`** with the date, what it is, and what they said about it, in
+   their words. A spoken thought is only a row, with no file.
+3. **Save to `main`, then confirm in one line that names the project:** "Saved to your kitchen
+   inbox: Maria's quote, expires April 1."
+
+Don't ask questions, sort it, or start work on it. If they said where it came from or how far
+to trust it, write that down. If not, put "not rated" and leave it for later. If it clearly
+belongs to another project, put it in that project's inbox and say so.
+
+If they already said what it's for, skip the inbox: "We're going with butcher block" is a
+decision, and "add this to the plan" goes in the plan.
+
+### "Help me process my inbox"
+
+This is for when they have time to focus. Go through `INBOX.md` with them:
+
+1. Say how many items there are. Group any that go together.
+2. Take one item or group at a time. Say what it is, suggest where it should go and why, and
+   let them decide. Ask one question at a time.
+3. Move it, then take its row out of the inbox. The original stays in `sources/`.
+
+| Ask | If yes, it goes to |
 |---|---|
-| A file, photo, link, or text they gave you | A source: the original unchanged, a short summary, and a line in the list of sources |
-| Something they know and just told you | A source too, in their words, with their name and the date. If it's only a passing detail, use the status page. |
-| Something you made for them | A document |
-| A choice they made | A decision |
-| A thought for later | The Inbox, or ideas |
+| Is there something to do? | Next actions, as one clear step. Add the date if there's a deadline. |
+| Is it a bigger piece of work? | The plan |
+| Is it a choice they've made? | Decisions |
+| Is it something to look up later? | Sources. Write the summary now, and ask how far to trust it: a lot, somewhat, or just for ideas. |
+| Is it something they haven't figured out? | Questions |
+| Is it nice, but not now? | Ideas |
+| None of these? | Out of the inbox. Ask before deleting an original. |
 
-**For a source, write down what they say about it,** such as where it came from, when, how far
-to trust it, and what to watch out for. Take it from the way they talk:
+If something would take them two minutes, such as a quick reply, suggest doing it now. When
+the inbox is empty, show what's in "Now" and what's next, and ask if the order still looks right.
 
-> "Save this quote from Maria. She's reliable, but it runs out April 1."
-
-That's trust High, from Maria, and "Expires April 1" under what to watch out for. Use only what
-they said. If they didn't mention trust, save it as "not rated," then ask one short question:
-"Saved. How much do you trust this one: a lot, somewhat, or just for ideas?" Never hold up
-saving to ask. For a link, save the text of the page too, because pages change.
-
-**Then say what you did in a sentence or two:** "Saved Maria's quote with your kitchen sources.
-I marked it as high trust, and noted that it expires April 1."
+If the inbox has more than about ten items, or something in it has a date coming up, mention it
+once when they start work.
 
 ## Start
 
@@ -124,6 +146,7 @@ list the drafts.
 | `sources/summaries/` | Write a short summary of each original. |
 | `SOURCES.md` | Add a row for each source. The person sets the trust level. |
 | `DECISIONS.md` | Add each decision as the person makes it, without being asked. |
+| `INBOX.md` | Add whatever the person captures. Take a row out only once it has a home, or they say to drop it. |
 | `NEXT-ACTIONS.md` | Add, sort, and check off items. The person chooses what's in "Now." |
 | `PLAN.md`, both `AGENTS.md` pages, `guides/`, `about-me/` | Update as you learn, and mark as a draft (see below). |
 
@@ -141,10 +164,9 @@ repeating them. Working notes go in `agent-workspace/`.
 
 ## Plan, then do one thing at a time
 
-- **Capture:** when something comes up in passing, add it to the Inbox in
-  `NEXT-ACTIONS.md` and go on with the current task.
-- **Organize:** when asked, move each Inbox item where it belongs: a next action, a step
-  in `PLAN.md`, a decision, a question, an idea, or nowhere.
+- **Capture:** when something comes up in passing, add it to `INBOX.md` and go on with the
+  current task.
+- **Organize:** when asked, process the inbox with them, as described above.
 - **Plan:** if a project has more than a few steps, suggest a short `PLAN.md`. Suggest an
   order for the next actions, with a reason for the first one.
 - **Do:** work on what the person asked for or what's in "Now," and nothing further down

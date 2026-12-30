@@ -24,7 +24,8 @@ in it. The `.md` at the end of a name only means it's a plain page of text.
 | Goal | `PROJECT.md` | What you're going for. Everything else follows it. | You. The AI asks before any change. |
 | Status | `CONTEXT.md` | Where things stand, and background the AI needs | AI, freely. Correct it any time. |
 | Plan | `PLAN.md` | The big steps from here to done | AI drafts, you check |
-| Next actions | `NEXT-ACTIONS.md` | What to do now, what's next, and an inbox for everything else | You choose what's in "Now." The AI keeps the rest tidy. |
+| Inbox | `INBOX.md` | Things you've captured but haven't dealt with yet | AI adds what you send. You sort it together. |
+| Next actions | `NEXT-ACTIONS.md` | What to do now, and what's next | You choose what's in "Now." The AI keeps the rest tidy. |
 | Rules for this project | `AGENTS.md` | Rules for this project only | AI drafts, you check |
 | Sources | `SOURCES.md` and `sources/` | Your original documents, a summary of each, and how far to trust them | You add originals and set the trust. AI summarizes. |
 | Decisions | `DECISIONS.md` | Every decision and why, never erased | AI adds each one as you make it |
@@ -46,6 +47,15 @@ when you notice something missing.
 **These pages are starting points.** What matters is that your goal, your information, your
 decisions, and your next steps are written somewhere the AI can use them. Skip pages you
 don't need, and ask for new ones, such as "Make a page about our food allergies."
+
+## Capture now, sort later
+
+When something comes up, send it to your project's session: a photo, a screenshot of a text
+message, or a thought you say out loud. Say "save this," with a few words about it. It goes in
+that project's inbox.
+
+When you have time to focus, say "help me process my inbox." The AI goes through it with you,
+one thing at a time.
 
 ## Get a page you can open or share
 
