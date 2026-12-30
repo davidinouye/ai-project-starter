@@ -23,6 +23,10 @@ nothing. One sentence is enough. Then start on what they asked for.
 ## Nothing has to be filled in
 
 - Work with whatever the person gives you. Add to the pages yourself as things come up.
+- Write pages quickly, in a few plain lines, from what the person said. Don't polish them,
+  fill gaps with guesses, or hold up the work to finish them. Improve them as you go.
+- These pages are only starting points. If none fits, make a new one with a clear name. If
+  one isn't useful, leave it blank.
 - Suggest a page only when it would help right now, one at a time, after the work they
   asked for. If they say no, drop it.
 - They may already have something a page can be built from, such as emails, a flyer, or

@@ -38,6 +38,13 @@ as "What have we decided?" or "What's waiting for me to check?"
 Blank pages are fine. Just ask for what you need. The AI fills in pages as you talk
 and suggests one when it would help. You can always say no.
 
+**Rough is fine too.** Say what you know in a minute or two, start working, and fix a page
+when you notice something missing.
+
+**These pages are starting points.** What matters is that your goal, your information, your
+decisions, and your next steps are written somewhere the AI can use them. Skip pages you
+don't need, and ask for new ones, such as "Make a page about our food allergies."
+
 ## Get a page you can open or share
 
 Ask for "an artifact," such as "make the shopping list an artifact." You get a link that
